@@ -5,6 +5,21 @@ askar // acute medicine registrar // hull, uk
 $ cat status.txt
 day:   keeping people alive
 night: shipping python
+
+$ uptime
+up 13 hours, on call, coffee: 4 cups, load average: high
+
+$ ls ~/projects
+apex-scanner/  bb-hq/  quran-hq/  story-engine/
+
+$ python -c "import this" | grep -i simple
+Simple is better than complex.
+
+$ git log --oneline -1
+a1b2c3d  next up: something clinical
+
+$ ping clinical-ai
+reply from rabbit-hole: how do you know an AI actually works on real patients?
 ```
 
 ## ⚡ Builds
@@ -21,7 +36,3 @@ night: shipping python
 ## 🧰 Stack
 
 `python` `flask` `pandas` `llm apis` `git`
-
-## 🔬 Rabbit hole
-
-Making AI that actually holds up at 3am on a real ward.
