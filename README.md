@@ -1,24 +1,27 @@
-# Hi, I'm Askar 👋
+```console
+$ whoami
+askar // acute medicine registrar // hull, uk
 
-**Doctor by day, coder by night.**
+$ cat status.txt
+day:   keeping people alive
+night: shipping python
+```
 
-Acute medicine registrar in Hull, UK. In my spare time I write Python, mostly automation pipelines that grew out of my own side projects, and I'm getting more and more into how AI can be used well in medicine.
+## ⚡ Builds
 
-## Things I've built
-
-| Project | What it does |
+| | |
 | --- | --- |
-| **Apex Scanner** | A stock-scanning web app (Python + Flask). Plain rules do the screening, and an LLM only steps in at the very end, because rules are easy to test and LLMs sometimes make things up. |
-| **BB HQ** | An automated YouTube pipeline: script, assemble, upload. |
-| **Quran HQ** | A pipeline that prepares and uploads Quran recitation videos. |
-| **Story Engine** | Turns still images and a script into short story videos. |
+| **Apex Scanner** | Stock scanner. Rules do the heavy lifting, an LLM gets the last word, never the first. |
+| **BB HQ** | YouTube channel on autopilot. Script → render → upload. Zero clicks. |
+| **Quran HQ** | Recitation videos, prepped and published by pipeline. |
+| **Story Engine** | Still images + a script in, short story videos out. |
 
-*Tidying these up and moving them here bit by bit.*
+`// repos landing here soon`
 
-## Usually found tinkering with
+## 🧰 Stack
 
-Python · Flask · pandas · LLM APIs · Git
+`python` `flask` `pandas` `llm apis` `git`
 
-## Currently curious about
+## 🔬 Rabbit hole
 
-How you check an AI tool actually works on real patients, not just on paper.
+Making AI that actually holds up at 3am on a real ward.
