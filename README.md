@@ -33,6 +33,13 @@ reply from rabbit-hole: how do you know an AI actually works on real patients?
 
 `// all works in progress. click through for the code`
 
+## 🧪 In the lab
+
+| | |
+| --- | --- |
+| **Heart disease risk model** | Logistic regression on a public dataset, evaluated properly: confusion matrix, sensitivity, PPV, ROC/AUC and calibration. |
+| **NEWS2 calculator** | The rule-based side: the UK early warning score, in plain testable Python. |
+
 ## 🧰 Stack
 
 `python` `flask` `pandas` `llm apis` `git`
