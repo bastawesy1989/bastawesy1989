@@ -2,27 +2,23 @@
 
 **Doctor by day, coder by night.**
 
-I'm an acute medicine registrar in the NHS (Hull, UK). Outside the ward, I build Python pipelines and I'm working towards safe, well-validated AI in healthcare.
+Acute medicine registrar in Hull, UK. In my spare time I write Python, mostly automation pipelines that grew out of my own side projects, and I'm getting more and more into how AI can be used well in medicine.
 
-## What I care about
-
-Clinical AI that supports decisions rather than makes them: rules that humans set and can test, AI only where rules can't cope, and a clinician making the final call. Then proper evaluation (external validation, the right metrics, monitoring after go-live) before anything touches patients.
-
-## Projects
+## Things I've built
 
 | Project | What it does |
 | --- | --- |
-| **Apex Scanner** | Stock-scanning web app (Python + Flask). Rules-based screening does the heavy lifting; an LLM is used only at the final step, because rules are testable and LLMs can hallucinate. |
-| **BB HQ** | Automated YouTube content pipeline in Python: scripting, assembly and upload. |
-| **Quran HQ** | Pipeline that prepares and uploads Quran recitation videos. |
-| **Story Engine** | Turns static images and a script into short story videos. |
+| **Apex Scanner** | A stock-scanning web app (Python + Flask). Plain rules do the screening, and an LLM only steps in at the very end, because rules are easy to test and LLMs sometimes make things up. |
+| **BB HQ** | An automated YouTube pipeline: script, assemble, upload. |
+| **Quran HQ** | A pipeline that prepares and uploads Quran recitation videos. |
+| **Story Engine** | Turns still images and a script into short story videos. |
 
-*Repositories are being cleaned up and published here.*
+*Tidying these up and moving them here bit by bit.*
 
-## Tools
+## Usually found tinkering with
 
 Python · Flask · pandas · LLM APIs · Git
 
-## Interests
+## Currently curious about
 
-Clinical AI evaluation · AI safety and governance in the NHS · Automation
+How you check an AI tool actually works on real patients, not just on paper.
